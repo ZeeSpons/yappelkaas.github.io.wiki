@@ -69,9 +69,8 @@ Deze worden handmatig toegevoegd en zijn informatief bedoeld.
 
 ## 6. Discord & Communityregels
 
-De Discord hoort bij de community en hanteert exact deze regels:
+De Discord hoort bij de community en hanteert deze regels:
 
-> @everyone
 > ik ban je als je vervelend bent, grts appelkaas
 >
 > als een mod je vraagt te stoppen met vervelend doen, stop dat ook 🙏
